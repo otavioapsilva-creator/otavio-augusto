@@ -22,10 +22,14 @@ public class Pessoaa {
 
     // Setters
     public void setNome(String nome) {
+        if (nome == null || nome.isBlank()){
+            throw new IllegalArgumentException("nome invalido");
+        }
         this.nome = nome;
     }
 
     public void setDataNascimento(LocalDate dataNascimento) {
+
         this.dataNascimento = dataNascimento;
     }
 
